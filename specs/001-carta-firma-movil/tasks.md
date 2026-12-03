@@ -74,7 +74,7 @@ aparece vacía.
 ### Implementación de la Historia 2
 
 - [X] T010 [US2] En `docs/carta.js`, garantizar que la página empieza siempre vacía (RF-008): no usar `localStorage`, `sessionStorage`, cookies ni ningún envío de datos a servidores; en el evento `pageshow` (también cuando el navegador restaura la página al volver atrás) vaciar `#nombre`, `#dni`, la firma, los mensajes de error y `#aviso`
-- [ ] T011 [US2] Publicar en GitHub Pages (RF-007, research.md punto 6) — **acción pública: pedir confirmación al responsable antes de hacerla**: crear un repositorio en GitHub, subir la rama con `docs/`, y en Settings → Pages elegir "Deploy from a branch", rama de trabajo, carpeta `/docs`. Anotar el enlace HTTPS resultante en [quickstart.md](quickstart.md), apartado "Qué hace falta"
+- [X] T011 [US2] Publicar en GitHub Pages (RF-007, research.md punto 6) — **acción pública: pedir confirmación al responsable antes de hacerla**: crear un repositorio en GitHub, subir la rama con `docs/`, y en Settings → Pages elegir "Deploy from a branch", rama de trabajo, carpeta `/docs`. Anotar el enlace HTTPS resultante en [quickstart.md](quickstart.md), apartado "Qué hace falta"
 - [ ] T012 [US2] Abrir el enlace publicado en un móvil, rellenar a medias, enviarlo por WhatsApp a otra persona o grupo y abrirlo desde allí en otro móvil: debe salir vacío (prueba 8 de [quickstart.md](quickstart.md))
 
 **Punto de control**: las Historias 1 y 2 funcionan con el enlace real.

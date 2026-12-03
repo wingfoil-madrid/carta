@@ -5,7 +5,7 @@ código (principio III).
 
 ## Qué hace falta
 
-- carta publicada con un enlace HTTPS (ver [research.md](research.md), punto 6).
+- carta publicada en https://wingfoil-madrid.github.io/carta/ (GitHub Pages, carpeta `/docs` de https://github.com/wingfoil-madrid/carta).
 - Un móvil Android con Chrome y un iPhone con Safari, ambos con una cuenta de correo configurada.
 - Acceso a la bandeja de valmayor.iniciativa@gmail.com.
 - El modelo "Carta a firmar.pdf" para comparar.
