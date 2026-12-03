@@ -1,50 +1,50 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Constitución de carta
 
-## Core Principles
+## Principios
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicidad ante todo
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Ante dos soluciones que cumplen lo mismo, se elige SIEMPRE la más simple.
+carta es una versión 1: no se añade nada "por si acaso" ni se prepara para
+necesidades futuras que nadie ha pedido.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+*Por qué:* lo simple se termina antes, falla menos y es más fácil de cambiar.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### II. Cero alcance fantasma
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+NO se construye ninguna funcionalidad que no esté escrita en la spec.
+Si surge una idea nueva durante el trabajo, se apunta y se propone; no se
+construye hasta que se incorpore a la spec.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+*Por qué:* cada añadido no pedido cuesta tiempo y puede romper lo que sí se pidió.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### III. Verificable por una persona no técnica
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Cada criterio de éxito DEBE poder comprobarse usando carta, sin leer código.
+Si un criterio solo se puede comprobar mirando el código, se reescribe.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+*Por qué:* quien decide si carta funciona es quien la usa.
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+## Qué es carta
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Una herramienta para que una persona, desde un enlace compartido en grupos de
+WhatsApp, rellene en un PDF su nombre, apellidos y NIF junto a un texto breve,
+lo firme con el dedo en el móvil y lo envíe a un correo definido.
+El detalle de qué hace y qué no hace está en la spec, no aquí.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+## Forma de trabajar
+
+1. Primero la spec, después el plan, después el código.
+2. Antes de dar algo por terminado, una persona lo prueba en su móvil siguiendo
+   los criterios de éxito.
+3. Cualquier idea fuera de la spec va a una lista de propuestas, no al código.
+
+## Gobierno
+
+Esta constitución está por encima de cualquier otra práctica del proyecto.
+Cambiarla requiere escribir el cambio, explicar por qué y actualizar la versión:
+cambio de principios = versión mayor; principio o sección nuevos = versión menor;
+aclaraciones de redacción = parche.
+Cada spec, plan y revisión comprueba que se cumplen los tres principios.
+
+**Versión**: 1.0.0 | **Ratificada**: 2026-12-03 | **Última modificación**: 2026-12-03
