@@ -15,8 +15,8 @@ Nada se guarda: estos datos existen solo mientras la página está abierta en el
 
 | Campo | Tipo | Reglas (spec) |
 |-------|------|---------------|
-| Nombre y apellidos | texto | obligatorio (RF-004); se recortan espacios al principio y al final; si no cabe en la línea, se reduce el tamaño de letra hasta que quepa |
-| DNI | texto | obligatorio (RF-004); texto libre, sin comprobar formato (RF-002) |
+| Nombre y apellidos | texto | obligatorio (RF-004); máximo 80 caracteres; se recortan espacios al principio y al final; si no cabe en la línea, se reduce el tamaño de letra lo justo para que quepa |
+| DNI | texto | obligatorio (RF-004); máximo 20 caracteres; texto libre, sin comprobar formato (RF-002); mismo ajuste de tamaño que el nombre |
 | Firma | imagen | obligatoria (RF-004): al menos un trazo dibujado; Borrar firma la deja vacía (RF-003) |
 
 ## Carta firmada (resultado)
