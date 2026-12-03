@@ -17,9 +17,9 @@ whatsapp para que hagan lo mismo." (texto completo en la conversación del 2026-
 
 Una persona recibe en un grupo de WhatsApp un enlace a carta. Lo abre en su móvil, ve el texto
 de la carta, escribe su nombre y apellidos y su DNI, firma con el dedo en la pantalla y pulsa
-Enviar. Se abre la aplicación de correo de su móvil con un mensaje ya preparado para
-valmayor.iniciativa@gmail.com y la carta firmada en PDF adjunta. La persona pulsa Enviar en su
-correo y la carta llega a la iniciativa.
+Enviar. Carta copia la dirección valmayor.iniciativa@gmail.com y abre el menú Compartir del
+móvil con la carta firmada en PDF. La persona elige su aplicación de correo, pega la dirección
+en "Para" y pulsa Enviar. La carta llega a la iniciativa.
 
 **Por qué esta prioridad**: es el objetivo entero de carta. Sin esto no hay nada.
 
@@ -33,14 +33,17 @@ la firma.
    **entonces** ve el texto completo de la carta, un campo para nombre y apellidos, un campo
    para el DNI y una zona para firmar con el dedo.
 2. **Dado** que ha rellenado los dos campos y ha firmado, **cuando** pulsa Enviar, **entonces**
-   se abre su aplicación de correo con destinatario valmayor.iniciativa@gmail.com, un asunto y
-   texto ya escritos, y la carta en PDF adjunta.
-3. **Dado** el PDF adjunto, **cuando** se abre, **entonces** muestra el mismo texto y
+   carta le avisa de que la dirección valmayor.iniciativa@gmail.com está copiada y se abre el
+   menú Compartir del móvil con la carta en PDF.
+3. **Dado** el menú Compartir abierto, **cuando** elige su aplicación de correo, **entonces** se
+   abre un correo nuevo con la carta en PDF adjunta, y al pegar en "Para" aparece
+   valmayor.iniciativa@gmail.com.
+4. **Dado** el PDF adjunto, **cuando** se abre, **entonces** muestra el mismo texto y
    disposición que la carta modelo, con el nombre y apellidos tras "Yo Don", el DNI tras
    "con dni nº" y la firma bajo "Firma".
-4. **Dado** que la persona ha firmado mal, **cuando** pulsa Borrar firma, **entonces** la zona
+5. **Dado** que la persona ha firmado mal, **cuando** pulsa Borrar firma, **entonces** la zona
    de firma queda vacía y puede volver a firmar.
-5. **Dado** que falta algún campo o la firma, **cuando** pulsa Enviar, **entonces** carta le
+6. **Dado** que falta algún campo o la firma, **cuando** pulsa Enviar, **entonces** carta le
    indica qué falta y no continúa.
 
 ---
@@ -67,9 +70,13 @@ lo abre en su móvil y ve carta lista para rellenar, sin datos de nadie más.
 
 ### Casos límite
 
-- Si el móvil no tiene aplicación de correo configurada, carta no puede enviar la carta: se
-  muestra un mensaje que explica que hace falta una cuenta de correo en el móvil.
-- Si la persona cierra la aplicación de correo sin pulsar Enviar, la carta no se envía; puede
+- Si el móvil no tiene aplicación de correo configurada, no aparecerá en el menú Compartir: la
+  persona no podrá enviar la carta. Carta muestra siempre en pantalla que hace falta enviarla
+  por correo a valmayor.iniciativa@gmail.com.
+- Si el móvil no permite compartir archivos, carta descarga el PDF y muestra la dirección
+  valmayor.iniciativa@gmail.com para que la persona lo adjunte a un correo.
+- Si no se puede copiar la dirección, carta la muestra en pantalla para escribirla a mano.
+- Si la persona cierra el menú Compartir o el correo sin enviar, la carta no se envía; puede
   volver a carta y pulsar Enviar otra vez.
 - Si el nombre es largo, el texto cabe en la línea del PDF sin salirse de la página.
 - Si la misma persona envía varias veces, llegan varias cartas; carta no lo controla.
@@ -89,8 +96,11 @@ lo abre en su móvil y ve carta lista para rellenar, sin datos de nadie más.
   qué falta.
 - **RF-005**: Carta DEBE generar un PDF igual a la carta modelo, con los datos y la firma de la
   persona en su sitio.
-- **RF-006**: Al pulsar Enviar, carta DEBE abrir la aplicación de correo del móvil con
-  destinatario valmayor.iniciativa@gmail.com, asunto y texto ya rellenos, y el PDF adjunto.
+- **RF-006**: Al pulsar Enviar, carta DEBE copiar la dirección valmayor.iniciativa@gmail.com,
+  avisar de que está copiada y abrir el menú Compartir del móvil con el PDF, para que la
+  persona lo envíe desde su aplicación de correo pegando la dirección en "Para".
+- **RF-009**: Carta DEBE mostrar en pantalla, junto al botón Enviar, que la carta se envía por
+  correo a valmayor.iniciativa@gmail.com.
 - **RF-007**: Carta DEBE ser accesible desde un enlace que se pueda compartir y reenviar por
   WhatsApp, y abrirse en el navegador del móvil sin instalar nada.
 - **RF-008**: Carta NO DEBE guardar los datos ni la firma de nadie: cada persona que abre el
@@ -127,6 +137,8 @@ lo abre en su móvil y ve carta lista para rellenar, sin datos de nadie más.
 
 - Quien firma tiene una cuenta de correo configurada en su móvil; la carta se envía desde esa
   cuenta, no desde carta.
+- Una página web no puede abrir el correo con el destinatario puesto y el PDF adjunto a la vez;
+  por eso la persona pega la dirección en "Para" (decisión del responsable, 2026-12-03).
 - No se añade fecha a la carta, porque el modelo no la tiene.
 - Se mantiene "Yo Don" tal como está en el modelo, por decisión del responsable.
 - Quien firma no recibe copia aparte: el correo enviado queda en su bandeja de enviados.
