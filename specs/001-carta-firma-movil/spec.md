@@ -39,7 +39,7 @@ la firma.
    abre un correo nuevo con la carta en PDF adjunta, y al pegar en "Para" aparece
    valmayor.iniciativa@gmail.com.
 4. **Dado** el PDF adjunto, **cuando** se abre, **entonces** muestra el mismo texto y
-   disposición que la carta modelo, con el nombre y apellidos tras "Yo Don", el DNI tras
+   disposición que la carta modelo, con el nombre y apellidos tras "Yo D/Dña", el DNI tras
    "con dni nº" y la firma bajo "Firma".
 5. **Dado** que la persona ha firmado mal, **cuando** pulsa Borrar firma, **entonces** la zona
    de firma queda vacía y puede volver a firmar.
@@ -85,7 +85,7 @@ lo abre en su móvil y ve carta lista para rellenar, sin datos de nadie más.
 
 ### Requisitos funcionales
 
-- **RF-001**: Carta DEBE mostrar el texto fijo de la carta modelo: "Yo Don ___ con dni nº ___ /
+- **RF-001**: Carta DEBE mostrar el texto fijo de la carta modelo, con "Don" cambiado por "D/Dña": "Yo D/Dña ___ con dni nº ___ /
   APOYO la iniciativa de la reapertura de las instalaciones del embalse de Valmayor para la
   navegación a vela y a remo desde las instalaciones existentes y actualmente sin uso. / Firma".
 - **RF-002**: Carta DEBE pedir dos datos: nombre y apellidos (un solo campo) y DNI (un campo de
@@ -140,7 +140,7 @@ lo abre en su móvil y ve carta lista para rellenar, sin datos de nadie más.
 - Una página web no puede abrir el correo con el destinatario puesto y el PDF adjunto a la vez;
   por eso la persona pega la dirección en "Para" (decisión del responsable, 2026-12-03).
 - No se añade fecha a la carta, porque el modelo no la tiene.
-- Se mantiene "Yo Don" tal como está en el modelo, por decisión del responsable.
+- El modelo dice "Yo Don"; se cambia por "Yo D/Dña" en la página y en el PDF para que puedan firmar hombres y mujeres (decisión del responsable, 2026-12-04).
 - Quien firma no recibe copia aparte: el correo enviado queda en su bandeja de enviados.
 - No hay control de duplicados ni recuento de cartas; eso se mira en la bandeja de
   valmayor.iniciativa@gmail.com.

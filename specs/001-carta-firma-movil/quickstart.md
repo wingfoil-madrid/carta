@@ -19,7 +19,7 @@ código (principio III).
 | 3 | Firmar, pulsar Borrar firma | La zona queda vacía | RF-003 |
 | 4 | Rellenar, firmar y pulsar Enviar | Aviso de dirección copiada y se abre el menú Compartir con `carta-valmayor.pdf` | RF-006 |
 | 5 | Elegir la app de correo, pegar en "Para" y enviar | El correo sale con el PDF adjunto hacia valmayor.iniciativa@gmail.com | RF-006 |
-| 6 | Abrir el PDF recibido y ponerlo junto al modelo | Mismo texto y disposición; nombre tras "Yo Don", DNI tras "con dni nº", firma bajo "Firma"; "instalaciones" bien escrito | RF-005, RP-001, CE-003 |
+| 6 | Abrir el PDF recibido y ponerlo junto al modelo | Mismo texto y disposición; nombre tras "Yo D/Dña", DNI tras "con dni nº", firma bajo "Firma"; "instalaciones" bien escrito | RF-005, RP-001, CE-003 |
 | 7 | Probar con un nombre muy largo | El nombre cabe en la línea del PDF | Caso límite |
 | 8 | Reenviar el enlace por WhatsApp y abrirlo en otro móvil | La carta aparece vacía | RF-007, RF-008, CE-004 |
 | 9 | Repetir 1–6 en el otro sistema (Android / iPhone) | Igual resultado | CE-005 |

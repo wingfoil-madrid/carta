@@ -154,3 +154,5 @@ Pocas, porque casi todo está en `docs/carta.js`:
 - T009: pruebas locales hechas con Chrome en modo móvil (390 × 844): pasan las pruebas 1, 2, 3,
   6 y 7 de quickstart.md, los espacios en blanco cuentan como vacío, la dirección se copia y,
   sin Compartir, el PDF se descarga con su aviso.
+- 2026-12-04: "Yo Don" pasa a "Yo D/Dña" en la página y en el PDF (cambio pedido por el
+  responsable y recogido en spec.md, RF-001). La línea sigue cabiendo en el margen del modelo.

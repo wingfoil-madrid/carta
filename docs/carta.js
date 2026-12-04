@@ -10,7 +10,7 @@ const TEXTO_COMPARTIR =
   "Para: valmayor.iniciativa@gmail.com — Carta de apoyo a la reapertura de Valmayor";
 
 const TEXTO = {
-  inicio: "Yo Don",
+  inicio: "Yo D/Dña",
   medio: " con dni nº ",
   parrafo1:
     "APOYO la iniciativa de la reapertura de las instalaciones del embalse de Valmayor para la ",

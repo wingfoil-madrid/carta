@@ -6,7 +6,7 @@ Nada se guarda: estos datos existen solo mientras la página está abierta en el
 
 | Elemento | Valor |
 |----------|-------|
-| Línea 1 | "Yo Don" + hueco de nombre + "con dni nº" + hueco de DNI |
+| Línea 1 | "Yo D/Dña" + hueco de nombre + "con dni nº" + hueco de DNI |
 | Párrafo | "APOYO la iniciativa de la reapertura de las instalaciones del embalse de Valmayor para la navegación a vela y a remo desde las instalaciones existentes y actualmente sin uso." |
 | Pie | "Firma" + hueco de firma debajo |
 | Página | A4 vertical, letra Times, misma disposición que "Carta a firmar.pdf" |
